@@ -1,5 +1,6 @@
 # PL
-Cześć! <br>
+Niniejsza praca opiera się na systemie Breathless, stworzonym przez Fari RPGs (https://farirpgs.com/) – którego autorem i twórcą jest René-Pier Deshaies-Gélinas – i udostępnionym nam na mocy licencji Open RPG Creative (ORC).
+<br>Cześć! <br>
 Znajdziesz tu system do FoundryVTT do polskiego systemu [Ceres RPG](https://hengal.pl/ceres-1), wydany przez wydawnictwo Hengal. <br>
 Ceres to gra narracyjna z uniwersum Kalibana (sci-fi), w której gracze wcielają się w kosmicznych kowbojów.<br>
 System obsługuje język polski, w przyszłości, może i angielski.
@@ -14,7 +15,8 @@ System obsługuje język polski, w przyszłości, może i angielski.
 <br>Pozdrawiam,<br>
 AryaWeronika
 # ENG
-Hello!
+This work is based on Breathless, product of Fari RPGs (https://farirpgs.com/), developed and authored by René-Pier Deshaies-Gélinas, and licensed for our use under the Open RPG Creative (ORC) License.
+<br>Hello!
 I am pleased to publish a full-fledged FoundryVTT system for the [Ceres RPG](https://hengal.pl/ceres-1) published by Hengal.<br>
 Ceres is a narrative-driven game set in the Kaliban universe (sci-fi), in which players take on the roles of space cowboys. <br>
 The system currently supports Polish, with the possibility of English language support in the future.
